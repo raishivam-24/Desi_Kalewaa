@@ -33,7 +33,7 @@ export default function Hero({ scrollTo }) {
       <h1 className="dk-hero-title heading-hindi">{TAGLINES[taglineIdx]}</h1>
       <p className="dk-hero-coming-soon">
         <span className="dk-hero-coming-soon-dot" />
-        Coming soon in Bilaspur, Chhattisgarh
+        Open Near Sanjivani Hospital Smart Road Bilaspur, Chhattisgarh
       </p>
       <p className="dk-hero-sub">
         Authentic Chhattisgarhi cuisine, made with tradition, love, and the freshest local ingredients.

@@ -142,7 +142,7 @@ export const BRANCHES = Array.from({ length: 1 }, (_, i) => ({
   city: "Bilaspur",
   address: "Bilaspur, Chhattisgarh - PIN",
   timing: "10:00 AM - 10:00 PM",
-  phone: "+91 95751 18022",
+  phone: "+91 6262529495",
   parking: "Available",
   mapLink: "",
 }));
@@ -219,8 +219,8 @@ export const REVIEWS = [
 ];
 
 export const CONTACT = {
-  phone: "+91 9575118022 ",
-  whatsapp: "+91 9575118022",
+  phone: "+91 6262529495 ",
+  whatsapp: "+91 6262529495",
   email: "hello@desikalewaa.in",
   social: {
     instagram: "",

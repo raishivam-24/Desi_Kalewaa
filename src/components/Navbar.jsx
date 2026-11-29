@@ -10,7 +10,6 @@ export default function Navbar({ activeNav, scrolled, menuOpen, setMenuOpen, scr
           <div>
             <div className="dk-brand-name">Desi Kalewaa</div>
             <div className="dk-brand-sub">माटी की खुशबू, परंपरा का स्वाद</div>
-            <div className="dk-brand-owner">By Nitish Sahu</div>
           </div>
         </div>
 

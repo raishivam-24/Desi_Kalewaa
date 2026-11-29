@@ -30,7 +30,12 @@ export default function Footer({ scrollTo }) {
           </div>
         </div>
 
-        <div className="dk-footer-bottom">© 2026 Desi Kalewaa, by Nitish Sahu. All rights reserved.</div>
+        <div className="dk-footer-bottom">
+  <div>© 2026 Desi Kalewaa. All rights reserved.</div>
+  <div className="dk-footer-credit">
+    Built by <span className="dk-footer-credit-name">SuryaTech</span>
+  </div>
+</div>
       </div>
     </footer>
   );

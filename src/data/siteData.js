@@ -53,7 +53,7 @@ export const DISHES = [
   {
     id: "bread-chila",
     name: "ब्रेड चीला (Bread Chila)",
-    img: "/dishes/placeholder.svg",
+    img: "/dishes/bread-chila.jpg",
     ingredients: "Bread, gram flour batter, spices, oil",
     history: "A quick, crispy take on the classic chila, made with bread.",
     calories: "",
@@ -63,7 +63,7 @@ export const DISHES = [
   {
     id: "poha",
     name: "पोहा (Poha)",
-    img: "/dishes/placeholder.svg",
+    img: "/dishes/poha.jpg",
     ingredients: "Flattened rice, onion, mustard seeds, curry leaves, peanuts, turmeric",
     history: "A light, comforting breakfast favourite, served hot.",
     calories: "",
@@ -73,7 +73,7 @@ export const DISHES = [
   {
     id: "sabudana-bada",
     name: "साबूदाना बड़ा (Sabudana Bada)",
-    img: "/dishes/placeholder.svg",
+    img: "/dishes/sabudana-bada.jpg",
     ingredients: "Sabudana, boiled potato, peanuts, green chili, oil",
     history: "Crisp fritters made from sago, golden outside and soft inside.",
     calories: "",
@@ -93,7 +93,7 @@ export const DISHES = [
   {
     id: "urad-bada",
     name: "उड़द बड़ा (Urad Bada)",
-    img: "/dishes/placeholder.svg",
+    img: "/dishes/urad-bada.jpg",
     ingredients: "Urad dal, ginger, green chili, black pepper, oil",
     history: "Crispy fried urad dal fritters, best enjoyed hot with chutney.",
     calories: "",
@@ -103,7 +103,7 @@ export const DISHES = [
   {
     id: "mirchi-bhajiya",
     name: "मिर्ची भजिया (Mirchi Bhajiya)",
-    img: "/dishes/placeholder.svg",
+    img: "/dishes/mirchi-bhajiya.jpg",
     ingredients: "Green chili, gram flour batter, spices, oil",
     history: "Green chilies coated in spiced gram-flour batter and fried golden.",
     calories: "",
@@ -113,7 +113,7 @@ export const DISHES = [
   {
     id: "mangodi",
     name: "मंगोड़ी (Mangodi)",
-    img: "/dishes/placeholder.svg",
+    img: "/dishes/mangodi.jpg",
     ingredients: "Moong dal, ginger, green chili, oil",
     history: "Soft and crunchy moong dal fritters, a classic tea-time snack.",
     calories: "",
@@ -134,7 +134,7 @@ export const DISHES = [
   {
     id: "dal-fara",
     name: "दाल फरा (Dal Fara)",
-    img: "/dishes/placeholder.svg",
+    img: "/dishes/dal-fara.jpg",
     ingredients: "Rice flour, lentils, spices, tempering",
     history: "Chhattisgarhi rice-flour fara served with a flavourful dal.",
     calories: "",
@@ -144,7 +144,7 @@ export const DISHES = [
   {
     id: "dahi-kachori",
     name: "दही कचौरी (Dahi Kachori)",
-    img: "/dishes/placeholder.svg",
+    img: "/dishes/dahi-kachori.jpg",
     ingredients: "Crisp kachori, curd, chutneys, sev, spices",
     history: "Crisp kachori topped with chilled curd and tangy chutneys.",
     calories: "",
@@ -154,7 +154,7 @@ export const DISHES = [
   {
     id: "dahi-bada",
     name: "दही बड़ा (Dahi Bada)",
-    img: "/dishes/placeholder.svg",
+    img: "/dishes/dahi-bada.jpg",
     ingredients: "Urad dal bada, curd, spices, chutney",
     history: "Soft bada soaked in smooth, lightly spiced curd.",
     calories: "",
@@ -164,7 +164,7 @@ export const DISHES = [
   {
     id: "gulgula",
     name: "गुलगुला (Gulgula)",
-    img: "/dishes/placeholder.svg",
+    img: "/dishes/gulgula.jpg",
     ingredients: "Wheat flour, jaggery, fennel seeds, oil",
     history: "Soft, sweet fritters, a traditional treat.",
     calories: "",
@@ -174,7 +174,7 @@ export const DISHES = [
   {
     id: "gulab-jamun",
     name: "गुलाब जामुन (Gulab Jamun)",
-    img: "/dishes/placeholder.svg",
+    img: "/dishes/gulab-jamun.jpg",
     ingredients: "Khoya, sugar syrup, cardamom",
     history: "Soft milk-solid dumplings soaked in cardamom-scented syrup.",
     calories: "",
@@ -184,7 +184,7 @@ export const DISHES = [
   {
     id: "bhata-bhajiya",
     name: "भटा भजिया (Bhata Bhajiya)",
-    img: "/dishes/placeholder.svg",
+    img: "/dishes/bhata-bhajiya.jpg",
     ingredients: "Brinjal, gram flour batter, spices, oil",
     history: "Brinjal slices dipped in spiced gram-flour batter and fried crisp.",
     calories: "",
@@ -194,7 +194,7 @@ export const DISHES = [
   {
     id: "dhokla",
     name: "ढोकला (Dhokla)",
-    img: "/dishes/placeholder.svg",
+    img: "/dishes/dhokla.jpg",
     ingredients: "Gram flour, curd, mustard seeds, green chili, curry leaves",
     history: "Soft, spongy steamed gram-flour snack finished with a tempering.",
     calories: "",
@@ -204,7 +204,7 @@ export const DISHES = [
   {
     id: "chai",
     name: "चाय (Chai)",
-    img: "/dishes/placeholder.svg",
+    img: "/dishes/chai.jpg",
     ingredients: "Tea leaves, milk, sugar, ginger, cardamom",
     history: "Freshly brewed hot tea.",
     calories: "",
@@ -212,7 +212,6 @@ export const DISHES = [
     category: "Beverages",
   },
 ];
-
 /* ── BRANCHES — placeholder structure, replace with real data ── */
 export const BRANCHES = Array.from({ length: 1 }, (_, i) => ({
   id: `branch-${i + 1}`,

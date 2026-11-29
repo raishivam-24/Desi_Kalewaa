@@ -3,7 +3,7 @@ import "../css/Menu.css";
 import { DISHES } from "../data/siteData";
 import { Tag, GoldDividerCenter } from "./UI";
 
-const CATEGORIES = ["All", "Breakfast", "Snacks", "Main", "Sweets"];
+const CATEGORIES = ["All", "Breakfast", "Snacks", "Sweets", "Beverages"];
 
 export default function Menu({ addToCart }) {
   const [activeCat, setActiveCat] = useState("All");

@@ -63,7 +63,7 @@ export const DISHES = [
   {
     id: "poha",
     name: "पोहा (Poha)",
-    img: "/dishes/poha.jpg",
+    img: "/dishes/placeholder.svg",
     ingredients: "Flattened rice, onion, mustard seeds, curry leaves, peanuts, turmeric",
     history: "A light, comforting breakfast favourite, served hot.",
     calories: "",
@@ -83,7 +83,7 @@ export const DISHES = [
   {
     id: "aloo-gunda",
     name: "आलू गुंडा (Aloo Gunda)",
-    img: "/dishes/aloo-gonda.jpg",
+    img: "/dishes/aloo-gunda.jpg",
     ingredients: "Potato, gram flour, spices, oil",
     history: "A comforting spiced potato preparation, a household favorite across the region.",
     calories: "",
@@ -93,7 +93,7 @@ export const DISHES = [
   {
     id: "urad-bada",
     name: "उड़द बड़ा (Urad Bada)",
-    img: "/dishes/urad-bada.jpg",
+    img: "/dishes/udad-bada.jpg",
     ingredients: "Urad dal, ginger, green chili, black pepper, oil",
     history: "Crispy fried urad dal fritters, best enjoyed hot with chutney.",
     calories: "",
@@ -144,7 +144,7 @@ export const DISHES = [
   {
     id: "dahi-kachori",
     name: "दही कचौरी (Dahi Kachori)",
-    img: "/dishes/dahi-kachori.jpg",
+    img: "/dishes/placeholder.svg",
     ingredients: "Crisp kachori, curd, chutneys, sev, spices",
     history: "Crisp kachori topped with chilled curd and tangy chutneys.",
     calories: "",
@@ -164,7 +164,7 @@ export const DISHES = [
   {
     id: "gulgula",
     name: "गुलगुला (Gulgula)",
-    img: "/dishes/gulgula.jpg",
+    img: "/dishes/placeholder.svg",
     ingredients: "Wheat flour, jaggery, fennel seeds, oil",
     history: "Soft, sweet fritters, a traditional treat.",
     calories: "",
@@ -174,7 +174,7 @@ export const DISHES = [
   {
     id: "gulab-jamun",
     name: "गुलाब जामुन (Gulab Jamun)",
-    img: "/dishes/gulab-jamun.jpg",
+    img: "/dishes/placeholder.svg",
     ingredients: "Khoya, sugar syrup, cardamom",
     history: "Soft milk-solid dumplings soaked in cardamom-scented syrup.",
     calories: "",
@@ -184,7 +184,7 @@ export const DISHES = [
   {
     id: "bhata-bhajiya",
     name: "भटा भजिया (Bhata Bhajiya)",
-    img: "/dishes/bhata-bhajiya.jpg",
+    img: "/dishes/placeholder.svg",
     ingredients: "Brinjal, gram flour batter, spices, oil",
     history: "Brinjal slices dipped in spiced gram-flour batter and fried crisp.",
     calories: "",
@@ -194,9 +194,9 @@ export const DISHES = [
   {
     id: "dhokla",
     name: "ढोकला (Dhokla)",
-    img: "/dishes/dhokla.jpg",
-    ingredients: "Gram flour, curd, mustard seeds, green chili, curry leaves",
-    history: "Soft, spongy steamed gram-flour snack finished with a tempering.",
+    img: "/dishes/chawal-dhokla.jpg",
+    ingredients: "Rice batter, curd, mustard seeds, green chili, curry leaves",
+    history: "Soft, spongy steamed rice dhokla finished with a tempering.",
     calories: "",
     price: "₹59",
     category: "Snacks",
@@ -204,7 +204,7 @@ export const DISHES = [
   {
     id: "chai",
     name: "चाय (Chai)",
-    img: "/dishes/chai.jpg",
+    img: "/dishes/placeholder.svg",
     ingredients: "Tea leaves, milk, sugar, ginger, cardamom",
     history: "Freshly brewed hot tea.",
     calories: "",

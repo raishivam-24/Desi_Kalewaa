@@ -56,23 +56,37 @@
   transform: translateY(-6px);
   box-shadow: 0 10px 28px rgba(92, 58, 33, 0.15);
 }
+
+/* Image box: same size on every card. The photo is shown in full (never cropped);
+   a blurred copy of the same photo fills the leftover space. */
 .dk-dish-img-wrap {
+  position: relative;
   width: 100%;
-  aspect-ratio: 4 / 3;
+  aspect-ratio: 1 / 1;
   background: #f0e6d6;
   overflow: hidden;
 }
+.dk-dish-img-wrap::before {
+  content: "";
+  position: absolute;
+  inset: -24px;
+  background-image: var(--dish-img);
+  background-size: cover;
+  background-position: center;
+  filter: blur(18px) brightness(0.92);
+}
 .dk-dish-img {
+  position: relative;
   width: 100%;
   height: 100%;
-  object-fit: cover;
-  object-position: center;
+  object-fit: contain;
   display: block;
   transition: transform 0.4s;
 }
 .dk-dish-card:hover .dk-dish-img {
-  transform: scale(1.05);
+  transform: scale(1.03);
 }
+
 .dk-dish-body {
   padding: 22px 22px 26px;
   flex: 1;

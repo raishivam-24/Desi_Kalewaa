@@ -37,7 +37,7 @@ export default function Menu({ addToCart }) {
         <div className="dk-dish-grid">
           {filtered.map((d) => (
             <div key={d.id} className="dk-dish-card">
-              <div className="dk-dish-img-wrap">
+              <div className="dk-dish-img-wrap" style={{ "--dish-img": `url(${d.img})` }}>
                 <img src={d.img} alt={d.name} className="dk-dish-img" />
               </div>
               <div className="dk-dish-body">

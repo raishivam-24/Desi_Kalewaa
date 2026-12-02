@@ -50,7 +50,16 @@ export default function Hero({ scrollTo }) {
         <button className="btn-dark" onClick={() => scrollTo("franchise")}>Franchise Inquiry</button>
       </div>
     </div>
-
+        <div className="dk-hero-dots">
+      {HERO_DISHES.map((_, i) => (
+        <button
+          key={i}
+          className={`dk-hero-dot ${i === slideIdx ? "dk-hero-dot--active" : ""}`}
+          onClick={() => setSlideIdx(i)}
+          aria-label={`Show slide ${i + 1}`}
+        />
+      ))}
+    </div>
     {/* Scrolling image strip at bottom */}
     {/* <div className="dk-hero-scroll-track-wrap">
       <div className="dk-hero-scroll-track">

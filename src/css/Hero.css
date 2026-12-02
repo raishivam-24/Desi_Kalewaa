@@ -401,3 +401,121 @@
     padding: 6px 14px;
   }
 }
+/* ═══════════ HERO POLISH (overrides) ═══════════ */
+.dk-hero {
+  padding: 130px 80px 90px;
+  justify-content: center;
+}
+
+/* slow zoom on the active background */
+.dk-hero-bg--active {
+  animation: dk-kenburns 7s ease-out forwards;
+}
+@keyframes dk-kenburns {
+  from { transform: scale(1); }
+  to   { transform: scale(1.08); }
+}
+
+/* stronger overlay so text is always readable */
+.dk-hero-overlay {
+  background:
+    linear-gradient(100deg, rgba(20, 10, 5, 0.88) 0%, rgba(20, 10, 5, 0.62) 45%, rgba(20, 10, 5, 0.25) 100%),
+    linear-gradient(to top, rgba(20, 10, 5, 0.55) 0%, transparent 35%);
+}
+
+.dk-hero-content {
+  max-width: 720px;
+}
+.dk-hero-logo {
+  width: 150px;
+  height: 150px;
+  margin-bottom: 20px;
+  border: 4px solid rgba(247, 240, 227, 0.9);
+  box-shadow: 0 8px 30px rgba(0, 0, 0, 0.5);
+  filter: none;
+}
+.dk-hero-title {
+  font-size: clamp(28px, 3.6vw, 46px);
+  line-height: 1.3;
+  min-height: 2.6em;
+  margin-bottom: 10px;
+}
+.dk-hero-coming-soon {
+  font-size: 13px;
+  margin: 6px 0 14px;
+}
+.dk-hero-sub {
+  font-size: 15px;
+  line-height: 1.7;
+  margin-bottom: 20px;
+}
+.dk-hero-dishes-row {
+  gap: 8px;
+  margin-bottom: 26px;
+}
+.dk-hero-dish-pill {
+  padding: 5px 14px;
+  font-size: 12.5px;
+}
+.dk-hero-actions {
+  margin-top: 0;
+  gap: 12px;
+}
+.dk-hero-actions button {
+  min-height: 48px;
+  white-space: nowrap;
+}
+
+/* slide dots */
+.dk-hero-dots {
+  position: absolute;
+  left: 80px;
+  bottom: 28px;
+  z-index: 3;
+  display: flex;
+  gap: 8px;
+}
+.dk-hero-dot {
+  width: 10px;
+  height: 10px;
+  border-radius: 50%;
+  border: none;
+  padding: 0;
+  cursor: pointer;
+  background: rgba(247, 240, 227, 0.4);
+  transition: width 0.3s, background 0.3s;
+}
+.dk-hero-dot--active {
+  width: 28px;
+  border-radius: 6px;
+  background: #e08a5c;
+}
+
+@media (max-width: 768px) {
+  .dk-hero {
+    padding: 120px 20px 70px;
+    align-items: center;
+    text-align: center;
+  }
+  .dk-hero-logo {
+    width: 110px;
+    height: 110px;
+  }
+  .dk-hero-title {
+    font-size: clamp(24px, 7vw, 32px);
+  }
+  .dk-hero-overlay {
+    background: linear-gradient(to bottom, rgba(20, 10, 5, 0.8) 0%, rgba(20, 10, 5, 0.65) 100%);
+  }
+  .dk-hero-actions button {
+    flex: 1 1 100%;
+  }
+  .dk-hero-dots {
+    left: 50%;
+    transform: translateX(-50%);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .dk-hero-bg--active { animation: none; }
+}

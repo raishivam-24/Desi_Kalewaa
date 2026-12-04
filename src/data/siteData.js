@@ -164,7 +164,7 @@ export const DISHES = [
   {
     id: "gulgula",
     name: "गुलगुला (Gulgula)",
-    img: "/dishes/placeholder.svg",
+    img: "/dishes/gulgula.jpg",
     ingredients: "Wheat flour, jaggery, fennel seeds, oil",
     history: "Soft, sweet fritters, a traditional treat.",
     calories: "",
@@ -184,7 +184,7 @@ export const DISHES = [
   {
     id: "bhata-bhajiya",
     name: "भटा भजिया (Bhata Bhajiya)",
-    img: "/dishes/placeholder.svg",
+    img: "/dishes/bhata-bhajiya.jpg",
     ingredients: "Brinjal, gram flour batter, spices, oil",
     history: "Brinjal slices dipped in spiced gram-flour batter and fried crisp.",
     calories: "",
@@ -204,7 +204,7 @@ export const DISHES = [
   {
     id: "chai",
     name: "चाय (Chai)",
-    img: "/dishes/placeholder.svg",
+    img: "/dishes/chai.jpg",
     ingredients: "Tea leaves, milk, sugar, ginger, cardamom",
     history: "Freshly brewed hot tea.",
     calories: "",

@@ -291,8 +291,68 @@ export const BLOG_POSTS = [
   },
 ];
 
+export const GOOGLE_REVIEW = {
+  rating: 4.9,
+  count: 266,
+  // opens the "write a review" box directly on the Google Maps profile
+  writeReviewUrl: "https://search.google.com/local/writereview?placeid=ChIJy2A0_AALKDoR_c2pekv1TKs",
+  // opens the reviews tab of the Google Maps profile
+  allReviewsUrl:
+    "https://www.google.com/maps/place/Desi+Kalewaa/@22.0840659,82.1389027,776m/data=!3m1!1e3!4m18!1m9!3m8!1s0x3a280b00fc3460cb:0xab4cf54b7aa9cdfd!2sDesi+Kalewaa!8m2!3d22.0840659!4d82.1389027!9m1!1b1!16s%2Fg%2F11zx6w309g!3m7!1s0x3a280b00fc3460cb:0xab4cf54b7aa9cdfd!8m2!3d22.0840659!4d82.1389027!9m1!1b1!16s%2Fg%2F11zx6w309g",
+};
+
 export const REVIEWS = [
-  // populate with { name, rating, text, source: "Google" | "Video", videoUrl? }
+  {
+    name: "Pradeep Singh",
+    source: "Google",
+    text: "Visited this place recently and had a fantastic experience. Every dish we ordered was fresh, tasty, and well-presented. Along with the great food, the aesthetic ambiance really sets the mood, and the accessible location makes it an easy choice to visit. Overall, spent a really good time here and highly recommend giving it a try!",
+  },
+  {
+    name: "Adv Seema Verma",
+    source: "Google",
+    text: "Desi Kalewaa में खाना बहुत स्वादिष्ट लगा। छत्तीसगढ़ी खाने का authentic taste मिला। माहौल भी अच्छा है। 😊😋🍱",
+  },
+  {
+    name: "Vivek Ekka",
+    source: "Google",
+    text: "The staff was fully cooperative and service was good and food was very good the desi Chhattisgarhi authentic taste",
+  },
+  {
+    name: "harshit Mohite",
+    tag: "Local Guide",
+    source: "Google",
+    text: "Great taste mujhe yaha ka Daal bada aur gulab jamaun bahut acha laga mujhe 😌",
+  },
+  {
+    name: "Anurag Garg",
+    source: "Google",
+    text: "बहुत ही शानदार अनुभव रहा! खाना बेहद स्वादिष्ट था और उसकी क्वालिटी भी काफी अच्छी …",
+  },
+  {
+    name: "Abhay Verma",
+    source: "Google",
+    text: "Good ambiance good test good staaff behaviour ovel 5 star place for cg food",
+  },
+  {
+    name: "status Hub",
+    source: "Google",
+    text: "Good food good mood must visit in affordable price and best quality",
+  },
+  {
+    name: "chandra kishore mahant",
+    source: "Google",
+    text: "Sabse aacha jgha nasta kr liye har time bilaspur me cg me",
+  },
+  {
+    name: "Akanksha Bhagat",
+    source: "Google",
+    text: "Bahut hi mast h ye to pura majja gya",
+  },
+  {
+    name: "Anjali Chandra",
+    source: "Google",
+    text: "Happy place 😁 happy food",
+  },
 ];
 
 export const CONTACT = {

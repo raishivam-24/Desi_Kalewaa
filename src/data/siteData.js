@@ -221,7 +221,7 @@ export const BRANCHES = Array.from({ length: 1 }, (_, i) => ({
   timing: "10:00 AM - 10:00 PM",
   phone: "+91 6262529495",
   parking: "Available",
-  mapLink: "",
+  mapLink: "https://maps.app.goo.gl/B6eWK91QKBo5UdYk9",
 }));
 
 export const FRANCHISE_REASONS = [
@@ -356,6 +356,8 @@ export const REVIEWS = [
 ];
 
 export const CONTACT = {
+   mapsLink: "https://maps.app.goo.gl/B6eWK91QKBo5UdYk9",
+  mapsEmbed: "https://www.google.com/maps?q=22.0840659,82.1389027&z=17&output=embed",
   phone: "+91 6262529495 ",
   whatsapp: "+91 6262529495",
   email: "hello@desikalewaa.in",

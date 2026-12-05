@@ -34,7 +34,25 @@ export default function Contact() {
             <div className="dk-contact-value">{CONTACT.email}</div>
           </a>
         </div>
-
+                {/* Google Maps */}
+        <div className="dk-map-wrap">
+          <iframe
+            title="Desi Kalewaa on Google Maps"
+            src={CONTACT.mapsEmbed}
+            className="dk-map-frame"
+            loading="lazy"
+            referrerPolicy="no-referrer-when-downgrade"
+            allowFullScreen
+          />
+          <a
+            href={CONTACT.mapsLink}
+            target="_blank"
+            rel="noopener noreferrer"
+            className="dk-map-btn"
+          >
+            📍 Open in Google Maps
+          </a>
+        </div>
         <div className="dk-contact-social">
           {CONTACT.social.instagram && (
             <a href={CONTACT.social.instagram} target="_blank" rel="noopener noreferrer">

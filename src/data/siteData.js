@@ -266,28 +266,28 @@ export const BLOG_POSTS = [
     title: "बोरे बासी के फायदे",
     excerpt: "जानिए कैसे यह पारंपरिक फर्मेंटेड चावल का व्यंजन सेहत के लिए फायदेमंद है।",
     date: "2026-05-12",
-    img: "/blog/bore-basi-benefits.jpg",
+    img: "/dishes/chawal-dhokla.jpg",
   },
   {
     id: "fara-history",
     title: "फरा का इतिहास",
     excerpt: "छत्तीसगढ़ के पारंपरिक त्योहारों में फरा का क्या महत्व है, जानिए इसकी पूरी कहानी।",
     date: "2026-04-28",
-    img: "/blog/fara-history.jpg",
+    img: "/dishes/fara.jpg",
   },
   {
     id: "cg-food-traditions",
     title: "छत्तीसगढ़ी खानपान की परंपरा",
     excerpt: "सदियों पुरानी खानपान की परंपराएं जो आज भी छत्तीसगढ़ के घरों में जीवित हैं।",
     date: "2026-04-10",
-    img: "/blog/cg-food-traditions.jpg",
+    img: "/dishes/chila.jpg",
   },
   {
     id: "millet-based-food",
     title: "मिलेट आधारित भोजन",
     excerpt: "मोटे अनाज से बने पारंपरिक व्यंजन और उनके पोषण संबंधी फायदे।",
     date: "2026-03-22",
-    img: "/blog/millet-based-food.jpg",
+    img: "/dishes/sabudana-bada.jpg",
   },
 ];
 

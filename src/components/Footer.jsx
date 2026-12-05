@@ -27,6 +27,12 @@ export default function Footer({ scrollTo }) {
             <div className="dk-footer-title">Contact</div>
             <div className="dk-footer-contact-item">📞 {CONTACT.phone}</div>
             <div className="dk-footer-contact-item">✉ {CONTACT.email}</div>
+            <div className="dk-footer-contact-item">
+              📍{" "}
+              <a href={CONTACT.mapsLink} target="_blank" rel="noopener noreferrer" className="dk-footer-map-link">
+                Find us on Google Maps
+              </a>
+            </div>
           </div>
         </div>
 

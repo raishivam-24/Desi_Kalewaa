@@ -63,7 +63,7 @@ export const DISHES = [
   {
     id: "poha",
     name: "पोहा (Poha)",
-    img: "/dishes/placeholder.svg",
+    img: "/dishes/poha.jpg",
     ingredients: "Flattened rice, onion, mustard seeds, curry leaves, peanuts, turmeric",
     history: "A light, comforting breakfast favourite, served hot.",
     calories: "",

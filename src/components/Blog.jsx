@@ -15,7 +15,7 @@ export default function Blog() {
         <div className="dk-blog-grid">
           {BLOG_POSTS.map((p) => (
             <article key={p.id} className="dk-blog-card">
-              <div className="dk-blog-img-wrap">
+              <div className="dk-blog-img-wrap" style={{ "--blog-img": `url(${p.img})` }}>
                 <img src={p.img} alt={p.title} className="dk-blog-img" />
               </div>
               <div className="dk-blog-body">

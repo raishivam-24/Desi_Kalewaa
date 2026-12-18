@@ -144,7 +144,7 @@ export const DISHES = [
   {
     id: "dahi-kachori",
     name: "दही कचौरी (Dahi Kachori)",
-    img: "/dishes/placeholder.svg",
+    img: "/dishes/dahi-kachori.jpg",
     ingredients: "Crisp kachori, curd, chutneys, sev, spices",
     history: "Crisp kachori topped with chilled curd and tangy chutneys.",
     calories: "",
@@ -174,7 +174,7 @@ export const DISHES = [
   {
     id: "gulab-jamun",
     name: "गुलाब जामुन (Gulab Jamun)",
-    img: "/dishes/placeholder.svg",
+    img: "/dishes/gulab-jamun.png",
     ingredients: "Khoya, sugar syrup, cardamom",
     history: "Soft milk-solid dumplings soaked in cardamom-scented syrup.",
     calories: "",
